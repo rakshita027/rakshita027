@@ -1,7 +1,7 @@
 # 🌸 Hey, I'm Rakshita Singh!
 
 <p align="center">
-  <b>Computer Science Student | Tech Enthusiast | Aspiring Product Manager | Aspiring Data Analyst</b>
+  <b>Computer Science Student | Tech Enthusiast | Aspiring Project & Product Manager | Aspiring Data Analyst</b>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ Programming & Development:
   <img src="https://skillicons.dev/icons?i=cpp,python,github,vscode" height="45" />
 </p>
 
-Data Analytics, Project Management & Tools:
+Data Analytics, Project/Product Management & Tools:
 
 <p align="left">
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
