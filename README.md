@@ -14,7 +14,7 @@
 
 - 🎓 Computer Science Undergraduate at SPSU.
 - 🎯 Technical Secretary, Student Council (2026–27).
-- 💡 Interested in AI/ML, Web Development and Product Management.
+- 💡 Interested in AI/ML, Web Development and Product/Project Management.
 - 📊 Exploring Data Analytics and technology-driven solutions.
 - 🚀 Passionate about innovation and problem-solving.
 - 🤝 Enjoy leadership, teamwork and public speaking.
