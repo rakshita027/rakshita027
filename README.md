@@ -1,8 +1,12 @@
 # 🌸 Hey, I'm Rakshita Singh!
 
-\<p align="center">   \<b>Computer Science Student | Tech Enthusiast | Aspiring Product Manager | Aspiring Data Analyst\</b> \</p>
+<p align="center">
+  <b>Computer Science Student | Tech Enthusiast | Aspiring Product Manager | Aspiring Data Analyst</b>
+</p>
 
-\<p align="center">   \<i>Learning, building and growing one step at a time. ♡\</i> \</p>
+<p align="center">
+  <i>Learning, building and growing one step at a time. ♡</i>
+</p>
 
 ---
 
@@ -11,16 +15,27 @@
 - 🎓 Computer Science Undergraduate at SPSU.
 - 🎯 Technical Secretary, Student Council (2026–27).
 - 💡 Interested in AI/ML, Web Development and Product Management.
+- 📊 Exploring Data Analytics and technology-driven solutions.
 - 🚀 Passionate about innovation and problem-solving.
 - 🤝 Enjoy leadership, teamwork and public speaking.
 
 ---
 
-## 🛠️ Skills
+Programming & Development:
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,html,css,mysql,git,github&theme=light](https://skillicons.dev/icons?i=c,cpp,python,html,css,mysql,git,github\&theme=light)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,github,vscode" height="45" />
+</p>
 
----
+Data Analytics, Project Management & Tools:
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/IBM_Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge" />
+</p>
 
 ## 🏆 Achievements
 
@@ -31,37 +46,40 @@
 - 👩‍💻 **Sub-Technical Head:** Programming & Coding Club.
 - 📊 **NPTEL Entrepreneurship:** 97%.
 
-\<details> \<summary>🌸 Leadership & Other Experiences\</summary>
+<details>
+  <summary>🌸 Leadership & Other Experiences</summary>
 
-- Former School President.
-- Hosted Ideathon Semifinal and Grand Finale.
-- Organizing Committee – 13th Convocation and Tech Showcase.
-- Coursera Professional Data Analytics Certification.
-- IBM Data Analyst Digital Badge.
-- C++ Developer Certification.
+  - Former School President.
+  - Hosted Ideathon Semifinal and Grand Finale.
+  - Organizing Committee – 13th Convocation and Tech Showcase.
+  - Coursera Professional Data Analytics Certification.
+  - IBM Data Analyst Digital Badge.
+  - C++ Developer Certification.
 
-\</details>
+</details>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project                       | Description                                                      |
-| ----------------------------- | ---------------------------------------------------------------- |
-| 👗 **Smart Wardrobe**         | Digital wardrobe and outfit management platform.                 |
+| Project | Description |
+|---|---|
+| 👗 **Smart Wardrobe** | Digital wardrobe and outfit management platform. |
 | 🌍 **Veyronix – BHU-DRISHTI** | Technology-driven solution addressing mining-related challenges. |
 
 ---
 
 ## 🌷 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rakshita027](https://github.com/rakshita027)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-D63384?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-D63384?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/rakshita-singh-391991389/](https://www.linkedin.com/in/rakshita-singh-391991389/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-E879A8?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-E879A8?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/rakshita027">
+    <img src="https://img.shields.io/badge/GitHub-D63384?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/rakshita-singh-391991389/">
+    <img src="https://img.shields.io/badge/LinkedIn-E879A8?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">\<i>Thanks for visiting! Keep creating, keep growing. ♡\</i>\</p>
+<p align="center">
+  <i>Thanks for visiting! Keep creating, keep growing. ♡</i>
+</p>
